@@ -9,11 +9,12 @@
 <li><b>Health records:</b> weight, meals, water, fasting, medications and reminders, workouts. Local by default.</li>
 <li><b>Account (required to use the app):</b> creating an account and signing in is required to use the app. We process your email address and user ID (and Apple or Google sign-in data if you choose them) through Supabase. Your health data stays on your device unless you turn on sync.</li>
 <li><b>Cloud backup (optional):</b> no health data is uploaded unless you enable sync and give explicit consent.</li>
-<li><b>Apple Health:</b> we read steps and activity only after you grant permission, and never share them.</li>
+<li><b>Apple Health:</b> after you grant permission we read steps, distance, active energy, sleep and resting heart rate to show them and compute your biological age on your device. Only if you turn the option on, we also write your weight, water intake, and your meals' calories and nutrients to the Health app. We never share Apple Health data with anyone or use it for advertising, and you can revoke access at any time in the Health app.</li>
 <li><b>Camera and photos:</b> for barcode scanning and food photo analysis. For AI analysis the photo (or text) is sent through our server to an AI provider to estimate the food; it is not linked to your name. Results are estimates you review before saving.</li>
 <li><b>Location:</b> used only while the app is in use to record walking and running routes, stored locally.</li>
 <li><b>Notifications:</b> local reminders for water, medications and the coach; you can turn them off.</li>
 <li><b>Subscriptions and free trial:</b> handled by Apple (StoreKit); we never see your card details. We verify subscription and trial status through our server and link it to your account.</li>
+<li><b>Password check:</b> when you create or change a password, we check that it is not in known breached-password lists using the Have I Been Pwned service with k-anonymity: only the first 5 characters of a SHA-1 hash are sent from your device. The password itself never leaves your device and is not stored by this check.</li>
 <li><b>Barcodes:</b> a barcode number may be sent to Open Food Facts to fetch product data.</li>
 </ul>
 <h2>Artificial intelligence</h2>
